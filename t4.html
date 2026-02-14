@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+</head>
+<body>
+
+<h2>Feedback Form</h2>
+
+<form>
+
+    <!-- Name -->
+    <label>Name:</label><br>
+    <input type="text" name="name" required>
+    <br><br>
+
+    <!-- Email Validation -->
+    <label>Email:</label><br>
+    <input type="email" name="email" required>
+    <br><br>
+
+    <!-- Phone Pattern Validation (10 digits only) -->
+    <label>Phone Number:</label><br>
+    <input type="text" 
+           name="phone" 
+           pattern="[0-9]{10}" 
+           placeholder="Enter 10 digit number"
+           required>
+    <br><br>
+
+    <!-- Dropdown Selection -->
+    <label>How did you hear about us?</label><br>
+    <select name="source" required>
+        <option value="">--Select--</option>
+        <option value="friends">Friends</option>
+        <option value="social">Social Media</option>
+        <option value="website">Website</option>
+        <option value="others">Others</option>
+    </select>
+    <br><br>
+
+    <!-- Textarea Message -->
+    <label>Your Feedback:</label><br>
+    <textarea name="message" rows="4" cols="30" required></textarea>
+    <br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>

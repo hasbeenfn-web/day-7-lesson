@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Merged Table Example</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Student Marks Table</h2>
+
+<table>
+
+    <!-- Heading Row (colspan example) -->
+    <tr>
+        <th colspan="4">Semester 1 Results</th>
+    </tr>
+
+    <!-- Column Names -->
+    <tr>
+        <th rowspan="2">Name</th>   <!-- rowspan example -->
+        <th colspan="2">Marks</th>  <!-- colspan example -->
+        <th rowspan="2">Total</th>
+    </tr>
+
+    <tr>
+        <th>Maths</th>
+        <th>Science</th>
+    </tr>
+
+    <!-- Data Row 1 -->
+    <tr>
+        <td>Aisha</td>
+        <td>85</td>
+        <td>90</td>
+        <td>175</td>
+    </tr>
+
+    <!-- Data Row 2 -->
+    <tr>
+        <td>Rahul</td>
+        <td>80</td>
+        <td>88</td>
+        <td>168</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
